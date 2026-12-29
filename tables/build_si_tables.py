@@ -56,7 +56,7 @@ def table_s1(t1, s3):
                                        "Resolution share (%)"])
 
 def table_s2():
-    g = pd.read_csv(f"{MR}/T_ladder_glc_national.csv"); h = pd.read_csv(f"{MR}/T_ladder_ghsl_thresholds.csv"); h = h[np.isclose(h.threshold, 0.2)]
+    g = pd.read_csv(f"{MR}/T_ladder_glc_national.csv"); h = pd.read_csv(f"{MR}/T_ladder_ghsl_thresholds.csv"); h = h[np.isclose(h.threshold, float(os.environ.get("BGD_GHSL_T", 0.225)))]
     z = pd.read_csv(f"{MR}/T_zones_ladder.csv"); z = z[(z.feature_type == "PA") & (z.year == 2020)].set_index(["product", "zone"]).urban_pct
     e = pd.read_csv(f"{TAB_MS}/pa_kba_core_buffer.csv"); e = e[(e["product"] == "ESA300") & (e.feature_type == "PA") & (e.year == 2020)].set_index("zone").urban_pct
     base = g[(g.factor == 1) & (g.year == 2020)].urban_maj_km2.iloc[0]; rows = []
@@ -146,7 +146,7 @@ if __name__ == "__main__":
     s3.to_csv(f"{TAB_MS}/aggregation_rules_300m.csv", index=False)
     s5a, s5b = table_s5(); s6a, s6b = table_s6()
     out = {"TableS1_decomposition": table_s1(t1, s3).round(2), "TableS2_resolution_ladder": table_s2().round(2), "TableS3_aggregation_rules": table_s3(s3).round(2),
-           "TableS4_threatened_species": table_s4(), "TableS5_red_list_categories": s5a, "TableS5_model_estimates": s5b,
-           "TableS6_hotspot_overlap": s6a, "TableS6_irreplaceability_classes": s6b, "TableS7_class_crosswalk": table_s7()}
+           "TableS7_threatened_species": table_s4(), "TableS10_red_list_categories": s5a, "TableS8_model_estimates": s5b,
+           "TableS13_hotspot_overlap": s6a, "TableS12_irreplaceability_classes": s6b, "TableS16_class_crosswalk": table_s7()}
     for k, v in out.items():
         v.to_csv(f"{OUT_TABLES}/{k}.csv", index=False, encoding="utf-8-sig"); print(k, len(v))

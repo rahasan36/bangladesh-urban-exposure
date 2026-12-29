@@ -1,0 +1,25 @@
+test,stat,observed,p_two_sided,ci_low,ci_high
+"within-cluster permutation, k=20",GLC30_2020,-0.43274796999571086,0.0047,,
+"within-cluster permutation, k=20",GLC30_gain,-0.2168160089031025,0.0015,,
+"within-cluster permutation, k=20",GHSL100_2020,-0.26747813122698205,0.0081,,
+"within-cluster permutation, k=20",GHSL100_gain,-0.09314036414377025,0.0006,,
+"within-cluster permutation, k=20",ESA300_2020,-0.08172346557332083,0.0001,,
+"within-cluster permutation, k=20",ESA300_gain,-0.07322982960886024,0.0001,,
+"within-cluster permutation, k=50",GLC30_2020,-0.43274796999571086,0.001,,
+"within-cluster permutation, k=50",GLC30_gain,-0.2168160089031025,0.0003,,
+"within-cluster permutation, k=50",GHSL100_2020,-0.26747813122698205,0.0022,,
+"within-cluster permutation, k=50",GHSL100_gain,-0.09314036414377025,0.0019,,
+"within-cluster permutation, k=50",ESA300_2020,-0.08172346557332083,0.0001,,
+"within-cluster permutation, k=50",ESA300_gain,-0.07322982960886024,0.0001,,
+"spatial block bootstrap, 50 km blocks, 108 blocks",GLC30_2020,-0.43274796999571086,,-0.6611917694224025,-0.19853428576337986
+"spatial block bootstrap, 50 km blocks, 108 blocks",GLC30_gain,-0.2168160089031025,,-0.35420647542686123,-0.12810901730224677
+"spatial block bootstrap, 50 km blocks, 108 blocks",GHSL100_2020,-0.26747813122698205,,-0.4369115847495115,-0.13073711333096324
+"spatial block bootstrap, 50 km blocks, 108 blocks",GHSL100_gain,-0.09314036414377025,,-0.1349480916874752,-0.04940955773353307
+"spatial block bootstrap, 50 km blocks, 108 blocks",ESA300_2020,-0.08172346557332083,,-0.15476874169680696,-0.03888373360455811
+"spatial block bootstrap, 50 km blocks, 108 blocks",ESA300_gain,-0.07322982960886024,,-0.14222019422189067,-0.03399301295265829
+"mixed model, random intercept per habitat cluster (k=50)",GLC30_2020,-0.3592733511137614,4.763703848006667e-13,-0.4566426811142301,-0.2619040211132927
+"mixed model, random intercept per habitat cluster (k=50)",GLC30_gain,-0.12889217706993122,4.553981529176759e-09,-0.17198221867769597,-0.08580213546216646
+"mixed model, random intercept per habitat cluster (k=50)",GHSL100_2020,-0.1658273573797971,1.153951241547849e-08,-0.22278376148266887,-0.1088709532769253
+"mixed model, random intercept per habitat cluster (k=50)",GHSL100_gain,-0.04466387771502706,8.198237132405313e-07,-0.062418268741712336,-0.02690948668834179
+"mixed model, random intercept per habitat cluster (k=50)",ESA300_2020,-0.08091634113495502,1.4666511312179438e-12,-0.1033240727279014,-0.058508609542008656
+"mixed model, random intercept per habitat cluster (k=50)",ESA300_gain,-0.07264448502840114,1.8147915902815896e-12,-0.09284597950881285,-0.052442990547989426

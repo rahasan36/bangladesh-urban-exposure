@@ -6,7 +6,7 @@ from rasterio.warp import reproject, Resampling
 from scipy import stats
 from scipy.ndimage import uniform_filter
 import statsmodels.formula.api as smf, time, warnings; warnings.filterwarnings("ignore")
-T0 = 0.2; DS = "GHSL100"; YEARS = [2000, 2005, 2010, 2015, 2020]
+T0 = T_GHSL; DS = "GHSL100"; YEARS = [2000, 2005, 2010, 2015, 2020]
 TABD = f"{OUT}/Tables"; SPD = f"{OUT}/Species"; HD = f"{OUT}/Harmonized"
 for d in (TABD, SPD, HD): os.makedirs(d, exist_ok=True)
 with rasterio.open(f"{OUT}/GHSL_land100.tif") as r: land = r.read(1).astype(bool); T = r.transform; crs = r.crs

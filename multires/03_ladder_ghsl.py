@@ -32,7 +32,7 @@ for yr in YEARS_GHSL:
     A_land = land.sum() * cell_km2; A_built = frac.sum() * cell_km2
     u100 = frac >= 0.5
     rows.append(dict(year=yr, factor=1, cell="100 m", land_km2=A_land, built_km2=A_built, urban_cat_maj_km2=u100.sum() * cell_km2,
-                     urban_meanfrac_km2=u100.sum() * cell_km2, urban_cat20_km2=(frac >= 0.2).sum() * cell_km2))
+                     urban_meanfrac_km2=u100.sum() * cell_km2, urban_cat20_km2=(frac >= T_GHSL).sum() * cell_km2))
     print(yr, "100 m: land", round(A_land), "built", round(A_built), "urban(>=0.5)", round(u100.sum() * cell_km2), "urban(>=0.2)", round((frac >= 0.2).sum() * cell_km2), f"{time.time()-t0:.0f}s", flush=True)
     for f, nm in [(3, "300 m"), (5, "500 m"), (10, "1000 m")]:
         L = blocksum(land.astype(np.uint8), f); S = blocksum((frac * 10000).astype(np.uint32), f) / 10000.0

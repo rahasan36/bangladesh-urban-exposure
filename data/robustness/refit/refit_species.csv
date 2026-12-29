@@ -1,0 +1,108 @@
+species,group,threatStatus,records
+Microhyla_rubra,Amphibians,Non-threatened,7
+Rhacophorus_bipunctatus,Amphibians,Non-threatened,11
+Fejervarya_nepalensis,Amphibians,Non-threatened,68
+Kaloula_taprobanica,Amphibians,Threatened,5
+Uperodon_globulosus,Amphibians,Threatened,7
+Botaurus_stellaris,Birds,Non-threatened,4
+Abroscopus_superciliaris,Birds,Non-threatened,6
+Yuhina_castaniceps,Birds,Data Deficient,8
+Chloropsis_cochinchinensis,Birds,Non-threatened,10
+Accipiter_nisus,Birds,Non-threatened,11
+Acrocephalus_orinus,Birds,Data Deficient,13
+Serilophus_lunatus,Birds,Non-threatened,16
+Zoothera_dauma,Birds,Non-threatened,17
+Alcippe_nipalensis,Birds,Non-threatened,17
+Arenaria_interpres,Birds,Non-threatened,20
+Pericrocotus_divaricatus,Birds,Non-threatened,22
+Emberiza_pusilla,Birds,Non-threatened,25
+Calandrella_raytal,Birds,Non-threatened,27
+Garrulax_monileger,Birds,Non-threatened,29
+Coracina_melaschistos,Birds,Non-threatened,30
+Treron_phayrei,Birds,Non-threatened,32
+Otus_sunia,Birds,Non-threatened,38
+Myophonus_caeruleus,Birds,Non-threatened,41
+Streptopelia_orientalis,Birds,Non-threatened,43
+Gracupica_contra,Birds,Non-threatened,49
+Lewinia_striatus,Birds,Non-threatened,54
+Saxicola_torquatus,Birds,Non-threatened,57
+Zapornia_fusca,Birds,Non-threatened,68
+Anas_crecca,Birds,Non-threatened,71
+Circus_melanoleucos,Birds,Non-threatened,73
+Netta_rufina,Birds,Non-threatened,80
+Falco_chicquera,Birds,Non-threatened,86
+Plegadis_falcinellus,Birds,Non-threatened,94
+Glareola_lactea,Birds,Non-threatened,98
+Clamator_jacobinus,Birds,Non-threatened,105
+Lonchura_striata,Birds,Non-threatened,127
+Ixobrychus_sinensis,Birds,Non-threatened,131
+Anthus_rufulus,Birds,Non-threatened,148
+Jynx_torquilla,Birds,Non-threatened,149
+Actitis_hypoleucos,Birds,Non-threatened,178
+Ardea_cinerea,Birds,Non-threatened,220
+Dendrocitta_vagabunda,Birds,Non-threatened,268
+Milvus_migrans,Birds,Non-threatened,378
+Spilopelia_chinensis,Birds,Non-threatened,434
+Halcyon_smyrnensis,Birds,Non-threatened,603
+Sterna_acuticauda,Birds,Threatened,6
+Calidris_tenuirostris,Birds,Threatened,19
+Ciconia_nigra,Birds,Threatened,50
+Notocrypta_paralysos,Butterflies,Non-threatened,10
+Discophora_sondaica,Butterflies,Non-threatened,21
+Appias_lyncida,Butterflies,Non-threatened,24
+Arhopala_centaurus,Butterflies,Non-threatened,31
+Delias_descombesi,Butterflies,Non-threatened,34
+Iambrix_salsala,Butterflies,Non-threatened,40
+Catopsilia_pyranthe,Butterflies,Non-threatened,53
+Melanitis_leda,Butterflies,Non-threatened,65
+Miletus_chinensis,Butterflies,Threatened,4
+Matapa_sasivarna,Butterflies,Threatened,5
+Euploea_crameri_nicevillei,Butterflies,Threatened,9
+Taxila_haquinus,Butterflies,Threatened,10
+Lamproptera_curius,Butterflies,Threatened,15
+Athyma_ranga,Butterflies,Threatened,17
+Appias_indra,Butterflies,Threatened,19
+Discolampa_ethion,Butterflies,Threatened,21
+Cheritra_freja,Butterflies,Threatened,24
+Halpe_porus,Butterflies,Threatened,25
+Mycalesis_perseus,Butterflies,Threatened,29
+Lethe_europa,Butterflies,Threatened,36
+Spalgis_epius,Butterflies,Threatened,49
+Philyra_globosa,Crustaceans,Data Deficient,4
+Macrobrachium_mirabile,Crustaceans,Non-threatened,11
+Macrobrachium_malcolmsonii,Crustaceans,Non-threatened,15
+Ceriodaphnia_reticulata,Crustaceans,Threatened,4
+Charybdis_natator,Crustaceans,Threatened,4
+Carcinoscorpius_rotundicauda,Crustaceans,Threatened,6
+Rama_chandramara,Freshwater fishes,Non-threatened,4
+Cynoglossus_arel,Freshwater fishes,Non-threatened,6
+Badis_chittagongis,Freshwater fishes,Data Deficient,9
+Taenioides_cirratus,Freshwater fishes,Non-threatened,11
+Schistura_savona,Freshwater fishes,Non-threatened,12
+Gagata_gagata,Freshwater fishes,Non-threatened,17
+Danio_rerio,Freshwater fishes,Non-threatened,23
+Pethia_phutunio,Freshwater fishes,Non-threatened,30
+Tenualosa_ilisha,Freshwater fishes,Non-threatened,41
+Anthracoceros_albirostris,Freshwater fishes,Non-threatened,59
+Clarias_batrachus,Freshwater fishes,Non-threatened,68
+Badis_badis,Freshwater fishes,Non-threatened,72
+Upupa_epops,Freshwater fishes,Non-threatened,281
+Danio_dangila,Freshwater fishes,Threatened,5
+Neoeucirrhichthys_maydelli,Freshwater fishes,Threatened,9
+Barilius_barna,Freshwater fishes,Threatened,17
+Ompok_pabo,Freshwater fishes,Threatened,28
+Notopterus_notopterus,Freshwater fishes,Threatened,71
+Pardofelis_marmorata,Mammals,Data Deficient,4
+Herpestes_auropunctatus,Mammals,Non-threatened,8
+Axis_axis,Mammals,Non-threatened,22
+Martes_flavigula,Mammals,Threatened,4
+Lepus_nigricollis,Mammals,Threatened,15
+Macaca_leonina,Mammals,Threatened,17
+Sphenomorphus_maculatus,Reptiles,Non-threatened,4
+Indotyphlops_jerdoni,Reptiles,Non-threatened,6
+Varanus_bengalensis,Reptiles,Non-threatened,12
+Bungarus_fasciatus,Reptiles,Non-threatened,25
+Hemidactylus_frenatus,Reptiles,Non-threatened,73
+Melanochelys_tricarinata,Reptiles,Threatened,5
+Rhabdophis_himalayanus,Reptiles,Threatened,6
+Cyclemys_gemeli,Reptiles,Threatened,14

@@ -12,6 +12,14 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter
 from matplotlib.gridspec import GridSpec
 import matplotlib.patheffects as PEF
+from matplotlib.font_manager import FontProperties as _FP
+_orig_set_size = _FP.set_size
+def _clamped(self, size):
+    try:
+        if size is not None and not isinstance(size, str): size = max(float(size), 8.0)
+    except (TypeError, ValueError): pass
+    return _orig_set_size(self, size)
+_FP.set_size = _clamped; _FP.set_fontsize = _clamped
 from matplotlib import font_manager as _fm
 if not any("Arial" in f.name for f in _fm.fontManager.ttflist):
     print("NOTE: Arial not found; falling back to Liberation Sans / DejaVu Sans. Install Arial (or ttf-mscorefonts) for the exact house style.")
@@ -22,17 +30,17 @@ else:
 FIG_MAIN = os.path.join(OUT_FIG, "main"); FIG_SUPP = os.path.join(OUT_FIG, "supplementary")
 os.makedirs(FIG_MAIN, exist_ok=True); os.makedirs(FIG_SUPP, exist_ok=True)
 BG = "#ffffff"; INK = "#000000"; INK2 = "#000000"; GRID = "#e6e6e6"
-BLUE, ORANGE, PURPLE, YELLOW, GRAY, NAVY, PINK, PEACH, GREEN, TEAL = "#3b7dd8", "#e8632b", "#7b2c8c", "#e6a100", "#8c8c8c", "#1f1f5e", "#d94a6a", "#f4a26a", "#2a9d5c", "#1a9e9a"
+BLUE, ORANGE, PURPLE, YELLOW, GRAY, NAVY, PINK, PEACH, GREEN, TEAL = "#0072B2", "#E69F00", "#6A3D9A", "#F0E442", "#8C8C8C", "#1F1F5E", "#CC79A7", "#F5C77E", "#009E73", "#56B4E9"
 C = {"GLC30": BLUE, "ESA300": ORANGE}; DSN = {"GLC30": "GLC_FCS30D, 30 m", "ESA300": "ESA CCI, 300 m"}
 SCOL = {"Least Concern": PEACH, "Near Threatened": PINK, "Threatened": PURPLE, "Data Deficient": GRAY}
 W = 183 / 25.4
-plt.rcParams.update({"font.family": ARIAL, "font.size": 8.5, "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlelocation": "left",
+plt.rcParams.update({"font.family": ARIAL, "font.size": 8, "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlelocation": "left",
     "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": INK, "axes.linewidth": 0.8, "axes.labelcolor": INK,
-    "xtick.color": INK, "ytick.color": INK, "xtick.labelsize": 8, "ytick.labelsize": 8, "axes.labelsize": 8.5,
-    "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "legend.frameon": False, "legend.fontsize": 8,
-    "pdf.fonttype": 42, "ps.fonttype": 42, "figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG, "savefig.dpi": 300, "lines.linewidth": 2.6, "lines.markersize": 7})
+    "xtick.color": INK, "ytick.color": INK, "xtick.labelsize": 8, "ytick.labelsize": 8, "axes.labelsize": 8,
+    "axes.grid": False, "grid.color": GRID, "grid.linewidth": 0.6, "legend.frameon": False, "legend.fontsize": 8,
+    "pdf.fonttype": 42, "ps.fonttype": 42, "figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG, "savefig.dpi": 300, "lines.linewidth": 1.2, "lines.markersize": 4})
 fmt = FuncFormatter(lambda v, p: f"{v:g}")
-def title(ax, letter, text): ax.set_title(f"{letter}.  {text}", pad=8, color=INK)
+def title(ax, letter, text): ax.text(-0.02, 1.03, letter, transform=ax.transAxes, fontsize=13, fontweight="bold", ha="right", va="bottom", color=INK)
 def fit_titles(fig, min_size=8.0):
     fig.canvas.draw(); r = fig.canvas.get_renderer()
     for ax in fig.axes:
@@ -47,7 +55,7 @@ def fit_titles(fig, min_size=8.0):
 def save(fig, name, supp=False):
     d = FIG_SUPP if supp else FIG_MAIN
     fit_titles(fig)
-    fig.savefig(f"{d}/{name}.png", bbox_inches="tight", pad_inches=0.04); plt.close(fig); print("saved", name)
+    fig.savefig(f"{d}/{name}.png", dpi=300, bbox_inches="tight", pad_inches=0.04); fig.savefig(f"{d}/{name}.pdf", bbox_inches="tight", pad_inches=0.04); plt.close(fig); print("saved", name)
 def mapax(ax):
     ax.grid(False); ax.set_axis_off(); ax.set_xlim(88.0, 92.7); ax.set_ylim(20.6, 26.65); ax.set_aspect("equal"); ax.set_anchor("N")
 def read300(path, band=1):
